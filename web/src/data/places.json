@@ -9593,6 +9593,141 @@
       ],
       "group": "eat",
       "image": null
+    },
+    {
+      "id": "bars-bar-de-verano",
+      "name": "Bar de Verano",
+      "category": "bars",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bar%20de%20Verano%2C%20Bruselas%207%2C%20Ju%C3%A1rez%2C%20CDMX",
+      "neighborhood": "Juárez",
+      "address": "Bruselas 7, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX",
+      "instagram": "bar.de.verano.df",
+      "vibe": "A Juárez café by morning and bar by afternoon, with negronis, wine and snacks. It began as a temporary summer bar and stayed.",
+      "lat": 19.4283739,
+      "lng": -99.1565002,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-01",
+      "group": "drinks",
+      "image": null,
+      "sources": [
+        {
+          "label": "The Happening, 25 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://thehappening.com/el-nuevo-spot-de-confianza-en-la-juarez/",
+          "note": "Profiled as a new neighbourhood spot: café by morning, bar by afternoon; negronis, wine, snacks. No precise opening date found."
+        },
+        {
+          "label": "Bar de Verano's Instagram profile (@bar.de.verano.df)",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.instagram.com/bar.de.verano.df/",
+          "note": "Bio gives Bruselas 7, Juárez, CDMX, café and bar hours. Hours are not shown on the site: the bio, an older post and a listing site give different days and times."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-01",
+          "url": "https://nominatim.openstreetmap.org/search?q=Bruselas%207%2C%20Ju%C3%A1rez%2C%20Ciudad%20de%20M%C3%A9xico",
+          "note": "Address-number match for 7 Calle Bruselas, Juárez; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "contemporary-grulla",
+      "name": "Grulla",
+      "category": "contemporary",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Grulla%2C%20N%C3%A1poles%2076%2C%20Ju%C3%A1rez%2C%20CDMX",
+      "neighborhood": "Juárez",
+      "address": "Nápoles 76, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX",
+      "instagram": "grullacdmx",
+      "vibe": "A Chinese salon in a historic Juárez building, from the creators of Fierro, with dumplings, noodles and sharing plates.",
+      "lat": 19.4252917,
+      "lng": -99.1587732,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-01",
+      "group": "eat",
+      "image": null,
+      "sources": [
+        {
+          "label": "The Happening, 30 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-noviembre-2026/",
+          "note": "Chinese salon from the creators of Fierro; chef Greg Wong. Open by 18 Oct 2026."
+        },
+        {
+          "label": "Instagram review, 18 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://www.instagram.com/reel/DepLBMbT8k8/",
+          "note": "Review of the dishes at Grulla."
+        },
+        {
+          "label": "Instagram post: Grulla acaba de abrir en la Juárez",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.instagram.com/p/DgJDVRyoyql/",
+          "note": "Search result text gives Nápoles 76, colonia Juárez and tags @grullacdmx, which is the handle used here. The Picks list had no handle."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-01",
+          "url": "https://nominatim.openstreetmap.org/search?q=N%C3%A1poles%2076%2C%20Ju%C3%A1rez%2C%20Ciudad%20de%20M%C3%A9xico",
+          "note": "Address-number match for 76 Calle Nápoles, Juárez; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "brunch-le-croco",
+      "name": "Le Croco",
+      "category": "brunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Croco%2C%20%C3%81msterdam%20155%2C%20Hip%C3%B3dromo%20Condesa%2C%20CDMX",
+      "neighborhood": "Hipódromo Condesa",
+      "address": "Ámsterdam 155 (inside Maison Lézard), Hipódromo, Cuauhtémoc, Ciudad de México, CDMX",
+      "instagram": "_le_croco_",
+      "vibe": "A swamp-themed bistro for breakfast and lunch inside Maison Lézard on Avenida Ámsterdam in Condesa. Reservations recommended.",
+      "lat": 19.4106016,
+      "lng": -99.1720342,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-01",
+      "group": "eat",
+      "image": null,
+      "sources": [
+        {
+          "label": "Time Out México, 19 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-21",
+          "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/le-croco",
+          "note": "First coverage of the opening; swamp bistro, breakfast and lunch, reservations recommended. Precise opening date not confirmed."
+        },
+        {
+          "label": "Instagram post from the restaurant",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.instagram.com/p/Dfh-BTdloRC/",
+          "note": "Says the bistro opens at Ámsterdam 155, Condesa, inside Maison Lézard. Hours are not shown on the site: this post and Time Out give different days."
+        },
+        {
+          "label": "Maison Lézard",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.maisonlezard.mx/experiences",
+          "note": "Lists the address as Ámsterdam 155, Condesa, inside Maison Lézard."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-01",
+          "url": "https://nominatim.openstreetmap.org/search?q=Avenida%20%C3%81msterdam%20155%2C%20Hip%C3%B3dromo%20Condesa%2C%20Ciudad%20de%20M%C3%A9xico",
+          "note": "Address-number match for 155 Avenida Amsterdam, Hipódromo; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
     }
   ],
   "meta": {
