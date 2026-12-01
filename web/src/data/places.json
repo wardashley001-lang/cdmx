@@ -9728,6 +9728,134 @@
         "Exact map pin",
         "Opening date"
       ]
+    },
+    {
+      "id": "japanese-enzu",
+      "name": "Enzu",
+      "category": "japanese",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Enzu%2C%20Paseo%20de%20la%20Reforma%20355%2C%20Cuauht%C3%A9moc%2C%20CDMX",
+      "neighborhood": "Cuauhtémoc",
+      "address": "Paseo de la Reforma 355, Cuauhtémoc, 06500 Ciudad de México, CDMX (inside Hyde Mexico City Reforma)",
+      "instagram": "enzumexicocity",
+      "vibe": "A contemporary Japanese restaurant with a 14-seat omakase counter and a sake and whisky bar, inside Hyde Mexico City Reforma.",
+      "lat": 19.4272297,
+      "lng": -99.1687304,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-01",
+      "group": "eat",
+      "image": null,
+      "sources": [
+        {
+          "label": "NEOMEN, 27 Sep 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://neomenmx.com/2026/09/27/enzu-reforma/",
+          "note": "Says it opened to the public on Monday 28 Sep 2026."
+        },
+        {
+          "label": "Infobae / press release, 16 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://www.infobae.com/america/agencias/2026/10/16/enzu-llega-a-reforma-con-una-propuesta-que-conecta-japon-londres-y-ciudad-de-mexico/",
+          "note": "Press coverage of the opening; other sources report an 8 Oct inauguration, so two opening dates exist (likely soft opening vs inauguration) and none is shown. Chef Jake Im; 14-seat omakase; sake, whisky and shochu bar."
+        },
+        {
+          "label": "OpenTable listing (restaurant-supplied map pin)",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.opentable.com/r/enzu-restaurante-y-bar-ciudad-de-mexico",
+          "note": "Lists Av. P.º de la Reforma 355, Cuauhtémoc, 06500 and map coordinates 19.4272297, -99.1687304; diner reviews show it is open. Hours are not shown on the site: the Picks list and hotel and listing pages give different times."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "contemporary-archivo",
+      "name": "Archivo",
+      "category": "contemporary",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Archivo%2C%20Tonal%C3%A1%20171%2C%20Roma%20Norte%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Tonalá 171, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, CDMX",
+      "instagram": "archv_0",
+      "vibe": "A Roma Norte restaurant from chef Paola Sepúlveda, serving recovered recipes with French and Middle Eastern influences.",
+      "lat": 19.4135428,
+      "lng": -99.1616478,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-01",
+      "group": "eat",
+      "image": null,
+      "sources": [
+        {
+          "label": "The Happening, 30 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-noviembre-2026/",
+          "note": "New-spot roundup; chef Paola Sepúlveda, recovered recipes. Opening date approximate (late Oct 2026): one visitor says 1 Nov, the day after it opened, but OpenTable shows diners from 25 Oct."
+        },
+        {
+          "label": "Time Out México listing",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/archivo",
+          "note": "Lists Archivo at Tonalá 171, Roma, Ciudad de México."
+        },
+        {
+          "label": "OpenTable listing (restaurant-supplied map pin)",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.opentable.com/r/archivo-ciudad-de-mexico",
+          "note": "Lists Tonalá 171 Roma Nte. Cuauhtémoc, 06700 and map coordinates 19.4135428, -99.1616478; it has 16 diner reviews so it is open. A street-level OpenStreetMap lookup put Tonalá 171 about 700 m away, so the listing pin is used."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "japanese-iwashi-lomas",
+      "name": "Iwashi Lomas",
+      "category": "japanese",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Iwashi%20Lomas%2C%20Monte%20Everest%20625%2C%20Lomas%20de%20Chapultepec%2C%20CDMX",
+      "neighborhood": "Lomas de Chapultepec",
+      "address": "Monte Everest 625, Lomas de Chapultepec, Miguel Hidalgo, 11000 Ciudad de México, CDMX",
+      "instagram": "sushiiwashi",
+      "vibe": "A nigiri-focused sushi bar in Lomas de Chapultepec, the new branch of Sushi Iwashi.",
+      "lat": 19.419456,
+      "lng": -99.21516,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-01",
+      "group": "eat",
+      "image": null,
+      "sources": [
+        {
+          "label": "The Happening, 30 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-noviembre-2026/",
+          "note": "Lists the new Lomas branch of Sushi Iwashi. The Polanco original is long established."
+        },
+        {
+          "label": "Caras México opening night, 22 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://www.instagram.com/p/De0JzllmyJr/",
+          "note": "Opening night around 22 Oct 2026."
+        },
+        {
+          "label": "Cuaik: Sushi Iwashi opens",
+          "checkedOn": "2026-12-01",
+          "url": "https://cuaik.com/NEWS-Sushi-Iwashi",
+          "note": "Says Sushi Iwashi has opened at Monte Everest 625, Lomas de Chapultepec (Grupo Hunan and Grupo Edo Kobayashi)."
+        },
+        {
+          "label": "Tripadvisor listing",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.tripadvisor.com/Restaurant_Review-g150800-d34714113-Reviews-Iwashi_Lomas-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
+          "note": "Lists Calle Monte Everest 625, Lomas de Chapultepec and map coordinates 19.419456, -99.21516. Hours not copied (the listing text was cut off)."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin"
+      ]
     }
   ],
   "meta": {
