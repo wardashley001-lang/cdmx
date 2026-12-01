@@ -9493,6 +9493,99 @@
         "Category (café vs. restaurant)"
       ],
       "hours": "Tuesday–Friday 8:30 AM–12 PM and 1:30–5 PM; Saturday–Sunday 9 AM–1 PM and 2:30–4:30 PM"
+    },
+    {
+      "id": "cafe-la-cabra-coffee",
+      "name": "La Cabra Coffee",
+      "category": "cafe",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La%20Cabra%20Coffee%2C%20Av.%20Sonora%20149%2C%20Hip%C3%B3dromo%20Condesa%2C%20CDMX",
+      "neighborhood": "Hipódromo Condesa",
+      "address": "Av. Sonora 149, Hipódromo, Cuauhtémoc, 06100 Ciudad de México, CDMX",
+      "instagram": "lacabracoffee",
+      "vibe": "A Danish specialty coffee shop and bakery on Avenida Sonora in Hipódromo Condesa. No reservations.",
+      "lat": 19.4144971,
+      "lng": -99.1693142,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-01",
+      "hours": "Monday–Sunday 8 AM–6 PM",
+      "sources": [
+        {
+          "label": "La Cabra's official Condesa page",
+          "checkedOn": "2026-12-01",
+          "url": "https://us.lacabra.com/pages/condesa",
+          "note": "Café and bakery on Avenida Sonora in Condesa, Av Sonora 149, Hipódromo, Cuauhtémoc, 06100. Opening hours Monday–Sunday 8AM–6PM. \"We do not take table reservations.\""
+        },
+        {
+          "label": "Quién hotspots, 10 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-11",
+          "url": "https://www.quien.com/placeres/2026/11/10/los-hotspots-en-cdmx-de-este-mes",
+          "note": "Listed as an announced opening for 12 Nov 2026; Danish specialty coffee and Scandinavian bakery, cardamom buns."
+        },
+        {
+          "label": "Instagram post: La Cabra Coffee abrió en la Condesa",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.instagram.com/p/Df6CU5JDDtt/",
+          "note": "Post title says La Cabra Coffee opened in the Condesa, at Sonora 149, Hipódromo (read from the search result)."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-01",
+          "url": "https://nominatim.openstreetmap.org/search?q=Avenida+Sonora+149+Hipodromo+Condesa",
+          "note": "Address-number match for 149 Avenida Sonora, Hipódromo; pin is address-level, not confirmed on the shop's door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin"
+      ],
+      "group": "coffee",
+      "image": null
+    },
+    {
+      "id": "mediterranean-mistral",
+      "name": "Mistral",
+      "category": "mediterranean",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mistral%2C%20Puebla%20403%2C%20Roma%20Norte%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Puebla 403, esq. Tampico, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, CDMX",
+      "instagram": "mistral_mx",
+      "vibe": "A Mediterranean restaurant from chef Daniel Ovadía in a Roma Norte casona, with dishes from North Africa and the Levant.",
+      "lat": 19.4201015,
+      "lng": -99.1750696,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-01",
+      "sources": [
+        {
+          "label": "Food & Travel México, 10 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://foodandtravel.mx/sabores/restaurante-mistral-navegar-por-el-mediterraneo-junto-al-chef-daniel-ovadia/",
+          "note": "Chef Daniel Ovadía; menu spans Libya, Algeria, Cyprus, Lebanon, Syria and Egypt. Says it was inaugurated in early September 2026."
+        },
+        {
+          "label": "Grand-opening invitation, 2 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-11-18",
+          "url": "https://www.instagram.com/reel/Dd-MSWgCPyl/",
+          "note": "Announces a \"GRAN APERTURA\" on Saturday 17 Oct. Two opening dates in the sources, likely a soft opening vs the grand opening; no opening date is shown on the site."
+        },
+        {
+          "label": "Facebook page and OpenTable listing",
+          "checkedOn": "2026-12-01",
+          "url": "https://www.opentable.com/r/restaurante-mistral-ciudad-de-mexico",
+          "note": "Search results show Puebla 403, Roma Norte, 06700 and an OpenTable listing, so it is taking bookings. Hours and prices not copied."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-01",
+          "url": "https://nominatim.openstreetmap.org/search?q=Puebla+403+Roma+Norte",
+          "note": "Address-number match for 403 Calle Puebla, Roma Norte; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin"
+      ],
+      "group": "eat",
+      "image": null
     }
   ],
   "meta": {
