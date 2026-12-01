@@ -4,7 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "qa:data": "node scripts/check-catalog.mjs",
+    "qa:data": "node scripts/check-catalog.mjs && node scripts/check-featured-photos.mjs",
+    "qa:featured-photos": "node scripts/check-featured-photos.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
