@@ -5964,15 +5964,22 @@
       ],
       "sourceFile": "CDMX.csv",
       "group": "eat",
-      "image": null,
+      "image": "photos/contemporary-animal-masaryk.jpg",
       "address": "C. Calderón de la Barca 108, Polanco, Polanco III Secc, Miguel Hidalgo, 11570 Ciudad de México, CDMX",
       "sources": [
         {
           "label": "Google Maps place listing",
           "checkedOn": "2026-11-02",
           "note": "Exact coordinates and street address from the Google Maps place listing for the saved place link."
+        },
+        {
+          "label": "Photo source: Animal Masaryk",
+          "checkedOn": "2026-11-12",
+          "url": "https://www.adearquitectos.mx/comercial/animal-masaryk",
+          "note": "Photo approved by Ashley on 2026-11-12. Credit shown on the site: Source: A de Arquitectos."
         }
-      ]
+      ],
+      "imageCredit": "Source: A de Arquitectos"
     },
     {
       "id": "contemporary-propio",
