@@ -5655,6 +5655,7 @@
         "Exact map pin"
       ],
       "hot": true,
+      "pick": {"text": "Bury me in this French onion soup. The soup of your dreams \u2014 hot right now in Roma, at La Belle Epoque, a new French restaurant.", "approvedOn": "2026-12-02"},
       "featuredOrder": 3,
       "featuredApprovalState": "approved",
       "imageCredit": "Photo: Sourced"
