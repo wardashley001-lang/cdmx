@@ -2418,7 +2418,7 @@
       "image": "photos/bars-baby-bar.jpg",
       "imageCredit": "Photo: Baby Bar (@babybar____)",
       "hot": true,
-      "featuredOrder": 6,
+      "featuredOrder": 10,
       "featuredApprovalState": "approved",
       "address": "C. Versalles 113, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX",
       "sources": [
@@ -4562,7 +4562,7 @@
       "group": "eat",
       "image": "photos/italian-la-bellezza.jpg",
       "hot": true,
-      "featuredOrder": 9,
+      "featuredOrder": 12,
       "featuredApprovalState": "approved",
       "imageCredit": "Photo: Sourced"
     },
@@ -4986,7 +4986,7 @@
         }
       ],
       "hot": true,
-      "featuredOrder": 5,
+      "featuredOrder": 9,
       "featuredApprovalState": "approved",
       "imageCredit": "Photo: Bikini Pizza",
       "gallery": [
@@ -8412,7 +8412,7 @@
       "group": "eat",
       "image": "photos/american-cassette.jpg",
       "hot": true,
-      "featuredOrder": 4,
+      "featuredOrder": 8,
       "featuredApprovalState": "approved",
       "imageCredit": "Photo: Sourced"
     },
@@ -8630,7 +8630,7 @@
         "approvedOn": "2026-11-06"
       },
       "hot": true,
-      "featuredOrder": 8,
+      "featuredOrder": 11,
       "featuredApprovalState": "approved",
       "imageCredit": "Photo: La Güera",
       "gallery": [
@@ -8732,7 +8732,7 @@
         "approvedOn": "2026-11-06"
       },
       "hot": true,
-      "featuredOrder": 7,
+      "featuredOrder": 5,
       "featuredApprovalState": "approved",
       "gallery": [
         "photos/bars-el-silverio-2.jpg",
@@ -8787,7 +8787,7 @@
           "note": "Checked by OpenClaw (source dated 2026-10-21): The current review says Juárez is debuting the bar and lists Versalles 57 with opening hours. Editorial evidence, not a same-day door check."
         }
       ],
-      "featuredOrder": 3,
+      "featuredOrder": 7,
       "featuredApprovalState": "approved",
       "imageCredit": "Photo: Astronomic",
       "gallery": [
@@ -8812,7 +8812,7 @@
       "group": "drinks",
       "image": "photos/bars-el-bar-condesa.webp",
       "hot": true,
-      "featuredOrder": 2,
+      "featuredOrder": 6,
       "featuredApprovalState": "approved",
       "sources": [
         {
@@ -9499,7 +9499,9 @@
         "Exact map pin",
         "Category (café vs. restaurant)"
       ],
-      "hours": "Tuesday–Friday 8:30 AM–12 PM and 1:30–5 PM; Saturday–Sunday 9 AM–1 PM and 2:30–4:30 PM"
+      "hours": "Tuesday–Friday 8:30 AM–12 PM and 1:30–5 PM; Saturday–Sunday 9 AM–1 PM and 2:30–4:30 PM",
+      "featuredOrder": 4,
+      "featuredApprovalState": "approved"
     },
     {
       "id": "cafe-la-cabra-coffee",
@@ -9540,13 +9542,23 @@
           "checkedOn": "2026-12-01",
           "url": "https://nominatim.openstreetmap.org/search?q=Avenida+Sonora+149+Hipodromo+Condesa",
           "note": "Address-number match for 149 Avenida Sonora, Hipódromo; pin is address-level, not confirmed on the shop's door."
+        },
+        {
+          "label": "Photo supplied by Ashley (bread and pastry counter)",
+          "checkedOn": "2026-12-02",
+          "url": "https://us.lacabra.com/pages/condesa",
+          "note": "Matches the images on La Cabra's own Condesa page; resized only, not edited. Venue permission to reuse not confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin"
       ],
       "group": "coffee",
-      "image": null
+      "image": "photos/cafe-la-cabra-coffee.webp",
+      "imageCredit": "Photo: La Cabra (@lacabracoffee)",
+      "isNew": true,
+      "featuredOrder": 2,
+      "featuredApprovalState": "approved"
     },
     {
       "id": "mediterranean-mistral",
@@ -9697,7 +9709,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-01",
       "group": "eat",
-      "image": null,
+      "image": "photos/brunch-le-croco.webp",
       "sources": [
         {
           "label": "Time Out México, 19 Nov 2026 (from Ashley's Picks list)",
@@ -9722,12 +9734,22 @@
           "checkedOn": "2026-12-01",
           "url": "https://nominatim.openstreetmap.org/search?q=Avenida%20%C3%81msterdam%20155%2C%20Hip%C3%B3dromo%20Condesa%2C%20Ciudad%20de%20M%C3%A9xico",
           "note": "Address-number match for 155 Avenida Amsterdam, Hipódromo; pin is address-level, not confirmed on the door."
+        },
+        {
+          "label": "Photo: Time Out México (Foto: cortesía Le Croco)",
+          "checkedOn": "2026-12-02",
+          "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/le-croco",
+          "note": "Dessert shot from the Time Out slideshow, credited there to Le Croco; cropped only, not edited. Ashley's own photos were too small (203 px wide) for a card. Venue permission to reuse not confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
-      ]
+      ],
+      "featuredOrder": 3,
+      "featuredApprovalState": "approved",
+      "imageCredit": "Photo: Le Croco (courtesy, via Time Out México)",
+      "isNew": true
     },
     {
       "id": "japanese-enzu",
