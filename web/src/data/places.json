@@ -9856,6 +9856,300 @@
       "unverifiedFields": [
         "Exact map pin"
       ]
+    },
+    {
+      "id": "tacos-los-super-elegantes",
+      "name": "Los Super Elegantes",
+      "category": "tacos",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Los%20Super%20Elegantes%2C%20Campeche%20396%2C%20Condesa%2C%20Cuauht%C3%A9moc%2C%20CDMX",
+      "neighborhood": "Condesa",
+      "address": "Campeche 396, Condesa, Cuauhtémoc, CDMX",
+      "instagram": "lossuperelegantes___",
+      "vibe": "A taco bar with six tacos on hand-pressed tortillas, including El Súper Elegante (sirloin, salsa verde, potato sticks) and a rib-eye chicharrón.",
+      "lat": 19.4101324,
+      "lng": -99.1757903,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "eat",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "Instagram opening announcement, 6 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://www.instagram.com/p/DeKiLPdyDEf/",
+          "note": "Announces the opening; a second post, 'WE ARE OPEN', is dated 5 Oct 2026. Listed hours: Mon–Sat 12:00–22:00, Sun 12:00–21:00 (not shown on the site)."
+        },
+        {
+          "label": "The Happening, 30 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-noviembre-2026/",
+          "note": "Listed among new openings."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-02",
+          "url": "https://nominatim.openstreetmap.org/search?q=396%20Calle%20Campeche%2C%20Condesa",
+          "note": "Address-number match; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "bakery-petite-folie-roma-norte",
+      "name": "Petite Folie Roma Norte",
+      "category": "bakery",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Petite%20Folie%20Roma%20Norte%2C%20Colima%2029%2C%20Roma%20Norte%2C%20Cuauht%C3%A9moc%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Colima 29, Roma Norte, Cuauhtémoc, CDMX",
+      "instagram": "petitefoliemx",
+      "vibe": "A French pastry shop with tarts, breakfasts, pan dulce and coffee. This is the Roma Norte branch of the Juárez original.",
+      "lat": 19.4212816,
+      "lng": -99.1550169,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "coffee",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "The Happening, 28 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-diciembre-2026/",
+          "note": "Lists the Roma Norte branch as new. It is a new branch of an existing patisserie; the exact opening day is not published."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-02",
+          "url": "https://nominatim.openstreetmap.org/search?q=Colima%2029%2C%20Roma%20Norte%2C%20Ciudad%20de%20M%C3%A9xico",
+          "note": "Address-number match; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "dessert-jocoque-house-polanco",
+      "name": "Jocoque House Polanco",
+      "category": "dessert",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jocoque%20House%20Polanco%2C%20Laguna%20de%20T%C3%A9rminos%20249%2C%20Polanco%2C%20Miguel%20Hidalgo%2C%20CDMX",
+      "neighborhood": "Polanco",
+      "address": "Laguna de Términos 249, Polanco, Miguel Hidalgo, CDMX",
+      "instagram": "jocoquehouse",
+      "vibe": "Arab sweets and jocoque: baklava de nuez, pistachio dedo de novia and coffee graibe. This is the new Polanco branch of Jocoque House.",
+      "lat": 19.4433053,
+      "lng": -99.1824288,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "coffee",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "The Happening, 30 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-noviembre-2026/",
+          "note": "Lists the Polanco branch as new. The branch's exact opening date is not published; the original Jocoque House pre-dates it."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-02",
+          "url": "https://nominatim.openstreetmap.org/search?q=249%20Calle%20Laguna%20de%20T%C3%A9rminos%2C%20Polanco",
+          "note": "Address-number match; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "cafe-soul-matcha-roma-norte",
+      "name": "Soul Matcha Roma Norte",
+      "category": "cafe",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soul%20Matcha%20Roma%20Norte%2C%20Tabasco%20151%2C%20Roma%20Norte%2C%20Cuauht%C3%A9moc%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Tabasco 151, Roma Norte, Cuauhtémoc, CDMX",
+      "instagram": "soulmatchamx",
+      "vibe": "A matcha bar, the second Soul Matcha, serving matcha with coconut water, chai and lemonade.",
+      "lat": 19.4194472,
+      "lng": -99.159431,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "coffee",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "The Happening, 28 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-diciembre-2026/",
+          "note": "Lists the Roma Norte spot as new. Second location of an existing matcha bar; the exact opening day is not published."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-02",
+          "url": "https://nominatim.openstreetmap.org/search?q=151%20Calle%20Tabasco%2C%20Roma%20Norte",
+          "note": "Address-number match; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "cafe-pileta",
+      "name": "Pileta",
+      "category": "cafe",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pileta%2C%20Aguascalientes%20112%2C%20Roma%20Sur%2C%20Cuauht%C3%A9moc%2C%20CDMX",
+      "neighborhood": "Roma Sur",
+      "address": "Aguascalientes 112, Roma Sur, Cuauhtémoc, CDMX",
+      "vibe": "An open-air café in the garden of a former women's swim club, with a short brunch menu, specialty coffee and matcha, hojicha with toasted rice, vermouth and vinyl.",
+      "lat": 19.408313,
+      "lng": -99.166438,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "coffee",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "Time Out México, 10 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/pileta",
+          "note": "Features it as new; no opening date is given. The page lists Aguascalientes 112 and the map coordinates used for the pin."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ],
+      "instagram": null
+    },
+    {
+      "id": "bars-bar-oliva",
+      "name": "Bar Oliva",
+      "category": "bars",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bar%20Oliva%2C%20Jalapa%2092%2C%20Roma%20Norte%2C%20Cuauht%C3%A9moc%2C%20CDMX%20%28inside%20Hotel%20Roma%20Nueve%20Dos%29",
+      "neighborhood": "Roma Norte",
+      "address": "Jalapa 92, Roma Norte, Cuauhtémoc, CDMX (inside Hotel Roma Nueve Dos)",
+      "instagram": "barolivamx",
+      "vibe": "A martini bar from Ricardo and Yayo Nava (Bar Mauro) inside the new Hotel Roma Nueve Dos, with a house martini made tableside and non-alcoholic options.",
+      "lat": 19.4191446,
+      "lng": -99.1611693,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "drinks",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "Time Out México (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/bares-y-cantinas/bar-oliva",
+          "note": "Profiles it as new in early Nov 2026; the exact opening day is not published. Listed as open Wed–Sun evenings (not shown on the site)."
+        },
+        {
+          "label": "The Happening, 28 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-diciembre-2026/",
+          "note": "Listed among new openings."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-02",
+          "url": "https://nominatim.openstreetmap.org/search?q=92%20Calle%20Jalapa%2C%20Roma%20Norte",
+          "note": "Address-number match; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "american-boa-steakhouse",
+      "name": "BOA Steakhouse",
+      "category": "american",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BOA%20Steakhouse%2C%20Oliver%20Goldsmith%2066%2C%20Polanco%2C%20Miguel%20Hidalgo%2C%20CDMX",
+      "neighborhood": "Polanco",
+      "address": "Oliver Goldsmith 66, Polanco, Miguel Hidalgo, CDMX",
+      "vibe": "The first Mexico location of a Hollywood-born steakhouse, with prime cuts including 40-day dry-aged New York strip and Japanese A5 wagyu, plus seafood and a DJ-led dining room.",
+      "lat": 19.4317974,
+      "lng": -99.2008318,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "eat",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "OpenTable, opening release 4 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://www.opentable.com/r/boa-steakhouse-ciudad-de-mexico",
+          "note": "Announces the opening; diners appear from 8 Nov. The listing gives the map coordinates used for the pin. No Instagram handle found."
+        },
+        {
+          "label": "Food & Pleasure, 30 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://foodandpleasure.com/restaurantes-nuevos-cdmx-noviembre-2026/",
+          "note": "Listed among Nov 2026 openings."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ],
+      "instagram": null
+    },
+    {
+      "id": "japanese-ramen-oscuro",
+      "name": "Ramen Oscuro",
+      "category": "japanese",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ramen%20Oscuro%2C%20R%C3%ADo%20de%20Janeiro%2056%2C%20Roma%20Norte%2C%20Cuauht%C3%A9moc%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Río de Janeiro 56, Roma Norte, Cuauhtémoc, CDMX",
+      "vibe": "A ramen spot across from Parque Río de Janeiro.",
+      "lat": 19.4210456,
+      "lng": -99.1597296,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "eat",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "The Happening, 30 Oct 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-noviembre-2026/",
+          "note": "Only source so far; lists it as new. Opening date and Instagram handle not published there. Listed as open Tue–Sun from 14:00 (not shown on the site)."
+        },
+        {
+          "label": "OpenStreetMap address geocode",
+          "checkedOn": "2026-12-02",
+          "url": "https://nominatim.openstreetmap.org/search?q=56%20Plaza%20R%C3%ADo%20de%20Janeiro%2C%20Roma%20Norte",
+          "note": "Address-number match; pin is address-level, not confirmed on the door."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ],
+      "instagram": null
     }
   ],
   "meta": {
