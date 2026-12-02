@@ -9826,6 +9826,12 @@
           "checkedOn": "2026-12-01",
           "url": "https://www.opentable.com/r/archivo-ciudad-de-mexico",
           "note": "Lists Tonalá 171 Roma Nte. Cuauhtémoc, 06700 and map coordinates 19.4135428, -99.1616478; it has 16 diner reviews so it is open. A street-level OpenStreetMap lookup put Tonalá 171 about 700 m away, so the listing pin is used."
+        },
+        {
+          "label": "Google Maps listing (via maps data)",
+          "checkedOn": "2026-12-02",
+          "url": "https://www.opentable.com.mx/r/archivo-ciudad-de-mexico",
+          "note": "Google Maps lists ARCHIVO at Tonalá 171, Roma Nte., coordinates 19.41354, -99.16165, matching the pin used here."
         }
       ],
       "unverifiedFields": [
@@ -10172,6 +10178,96 @@
         "Opening date"
       ],
       "instagram": null
+    },
+    {
+      "id": "contemporary-garda",
+      "name": "Garda Gastrobar",
+      "category": "contemporary",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Garda%20Gastrobar%2C%20Medell%C3%ADn%20176%2C%20Roma%20Norte%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Medellín 176, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, CDMX",
+      "instagram": "gardagastrobar",
+      "vibe": "An all-day gastrobar: bacon-and-eggs sandwich in the morning, focaccia with prosciutto and figs and natural wine later, with crudos and a focus on where ingredients come from.",
+      "lat": 19.4132755,
+      "lng": -99.1647879,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "eat",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "Draft Media (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://draftmedia.com.mx/garda-gastrobar-roma-norte-restaurante/",
+          "note": "Says it has been open since 21 Oct 2026 at Medellín 176, Roma Norte."
+        },
+        {
+          "label": "Garda's Instagram (@gardagastrobar)",
+          "checkedOn": "2026-12-02",
+          "url": "https://www.instagram.com/gardagastrobar/",
+          "note": "Bio gives Medellín 176, Roma Norte; a post announces a soft opening on 8 Oct. Hours are not shown on the site: the bio and OpenTable differ from each other in format."
+        },
+        {
+          "label": "Google Maps listing (via maps data)",
+          "checkedOn": "2026-12-02",
+          "url": "https://www.opentable.com.mx/r/garda-reservations-ciudad-de-mexico",
+          "note": "Google Maps lists Garda Gastrobar, Medellín 176, Roma Nte., operational; coordinates 19.41328, -99.16479. The listing links to Garda's OpenTable page."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
+    },
+    {
+      "id": "mexican-cibeles",
+      "name": "Cibeles",
+      "category": "mexican",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cibeles%20Restaurante%20Bar%2C%20Plaza%20Villa%20de%20Madrid%2017B%2C%20Roma%20Norte%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Plaza Villa de Madrid 17B, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, CDMX (facing the Cibeles fountain)",
+      "instagram": null,
+      "vibe": "A Mexican restaurant in the spirit of a traditional cantina, from chef Grecia Aragón (ex-Máximo, Em, Pujol), with sharing plates, a central bar and classic cocktails.",
+      "lat": 19.4203436,
+      "lng": -99.1669109,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
+      "group": "eat",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "Food & Travel México, 21 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://foodandtravel.mx/sabores/asi-es-el-nuevo-restaurante-cibeles-llegas-por-la-comida-te-quedas-por-el-ambiente/",
+          "note": "Says it has just opened. Exact opening day not published."
+        },
+        {
+          "label": "Revista Flow, 19 Nov 2026 (from Ashley's Picks list)",
+          "checkedOn": "2026-12-02",
+          "url": "https://revistaflow.com/cibeles-abre-en-la-roma-el-nuevo-restaurante-de-la-chef-grecia-aragon-que-reinventa-los-sabores-mexicanos/",
+          "note": "Presented the opening on 19 Nov 2026."
+        },
+        {
+          "label": "The Now Avenue, 25 Nov 2026",
+          "checkedOn": "2026-12-02",
+          "url": "https://thenowavenue.lat/2026/11/25/restaurante-cibeles-roma-grecia-aragon/",
+          "note": "Gives the address as Plaza Villa de Madrid 17B, facing the Cibeles fountain, Roma Norte. This settles the earlier conflict: the other address seen in a source, Tonalá 171, belongs to Archivo."
+        },
+        {
+          "label": "Google Maps listing (via maps data)",
+          "checkedOn": "2026-12-02",
+          "url": "https://www.opentable.com.mx/r/cantina-cibeles-cdmx",
+          "note": "Google Maps lists 'Cibeles Restaurante - Bar', Pl. Villa de Madrid 17b, operational; coordinates 19.42034, -99.16691. Instagram handle not found, not guessed."
+        }
+      ],
+      "unverifiedFields": [
+        "Exact map pin",
+        "Opening date"
+      ]
     }
   ],
   "meta": {
