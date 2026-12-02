@@ -78,13 +78,19 @@ export function noteOf(place: Place): string | null {
 /** Ashley's order for La Güera's Picks (also used for the map list). */
 export const PICK_ORDER = ["bars-el-silverio", "italian-bot-nico", "italian-lalo-roma-norte", "mexican-la-once-mil-roma-norte"];
 
+/** On the New & hot list: shelf places, plus new places from the Picks board (these may not have a photo yet, so they stay off the homepage shelf). */
+export function isOnNewList(p: { featuredOrder?: number | null; isNew?: boolean; sourceFile?: string }): boolean {
+  return p.featuredOrder != null || (p.isNew === true && (p.sourceFile ?? "").startsWith("PICKS_LIST"));
+}
+
 /** Map list order: picks first, then New & hot, then other places with photos, then the rest (stable). */
-export function mapListRank(p: { id: string; pick?: unknown; featuredOrder?: number | null; image?: string | null }): number {
+export function mapListRank(p: { id: string; pick?: unknown; featuredOrder?: number | null; image?: string | null; isNew?: boolean; sourceFile?: string }): number {
   if (p.pick) {
     const i = PICK_ORDER.indexOf(p.id);
     return i === -1 ? PICK_ORDER.length : i;
   }
   if (p.featuredOrder != null) return 100 + p.featuredOrder;
+  if (isOnNewList(p)) return 300;
   if (p.image) return 500;
   return 1000;
 }

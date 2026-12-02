@@ -10,7 +10,7 @@ import { Tag } from "../components/ds/Tag";
 import { Icon } from "../components/ds/Icon";
 import { SpotCard } from "../components/ds/SpotCard";
 import { SpotDetail } from "../components/SpotDetail";
-import { DATA, noteOf, photoUrl, PICK_ORDER } from "../lib/data";
+import { DATA, noteOf, photoUrl, PICK_ORDER, isOnNewList } from "../lib/data";
 import { GROUP_ORDER, CATEGORY_STYLE } from "../data/categoryStyle";
 import { useSaved } from "../lib/useSaved";
 import { useToast } from "../lib/ToastProvider";
@@ -234,6 +234,7 @@ export function Home() {
     return DATA.places.filter((p) => p.pick).sort((a, b) => rank(a.id) - rank(b.id));
   }, []);
   const hotShelf = featuredCandidates.slice(0, SHELF_SIZE);
+  const newListCount = useMemo(() => DATA.places.filter(isOnNewList).length, []);
 
   const hoods = useMemo(() => {
     const counts = new Map<string, number>();
@@ -358,7 +359,7 @@ export function Home() {
                 ? "Recent openings and fresh buzz, in provisional order. Final picks are pending approval; confirm details before you go."
                 : "New and buzzing right now, picked by me. Sources checked on the date above; confirm details before you go."
             }
-            seeAll={featuredCandidates.length > hotShelf.length ? { label: `See all ${featuredCandidates.length}`, onClick: () => goToMap(undefined, undefined, "hot") } : undefined}
+            seeAll={newListCount > hotShelf.length ? { label: `See all ${newListCount}`, onClick: () => goToMap(undefined, undefined, "hot") } : undefined}
           />
           <CardGrid places={hotShelf} onSave={onSave} onOpen={setSpot} isSaved={isSaved} />
         </Section>
