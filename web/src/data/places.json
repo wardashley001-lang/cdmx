@@ -10091,13 +10091,19 @@
           "checkedOn": "2026-12-09",
           "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/pileta",
           "note": "Press photo (cropped, not edited); venue has no website of its own. Credited to Time Out México; reuse permission not confirmed."
+        },
+        {
+          "label": "The Happening, 23 Sep 2026",
+          "checkedOn": "2026-12-09",
+          "url": "https://thehappening.com/8-nuevos-lugares-para-ir-por-un-cafecito-en-cdmx/",
+          "note": "Links the @pileta__pileta account; plants, vinyl every day, pet friendly."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
       ],
-      "instagram": null,
+      "instagram": "pileta__pileta",
       "imageCredit": "Photo: Time Out México"
     },
     {
@@ -10500,6 +10506,95 @@
       ],
       "unverifiedFields": [
         "Opening date"
+      ]
+    },
+    {
+      "id": "cafe-hart",
+      "name": "Hart",
+      "category": "cafe",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HART%20Bagels%20%26%20Specialty%20Coffee%2C%20Tokio%2022%2C%20Ju%C3%A1rez%2C%20CDMX",
+      "neighborhood": "Juárez",
+      "address": "Tokio 22, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX",
+      "instagram": "hartbagels",
+      "vibe": "A Juárez café with bagels, pastries and specialty coffee.",
+      "lat": 19.4241163,
+      "lng": -99.1708752,
+      "priceTier": null,
+      "occasionTags": [],
+      "hours": "Monday–Friday 8 AM–5:30 PM; Saturday–Sunday 9 AM–3:30 PM",
+      "sourceFile": "New cafés post (Ashley, 2026-12-09)",
+      "group": "coffee",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "The Happening, 23 Sep 2026",
+          "checkedOn": "2026-12-09",
+          "url": "https://thehappening.com/8-nuevos-lugares-para-ir-por-un-cafecito-en-cdmx/",
+          "note": "Lists Hart at Tokio 22, Juárez: bagels, pastries and specialty coffee; open from 8 am on weekdays and 9 am on weekends."
+        },
+        {
+          "label": "Google Maps listing (name and address matched)",
+          "checkedOn": "2026-12-09",
+          "note": "Pin and hours from the Google Maps place listing for HART - Bagels & Specialty Coffee, Tokio 22. Hours match the Instagram bio (@hartbagels)."
+        },
+        {
+          "label": "Hart's website hartbagels.com",
+          "checkedOn": "2026-12-09",
+          "url": "https://hartbagels.com",
+          "note": "Loyalty-card page only; no photos or menu, so no photo is used."
+        }
+      ],
+      "unverifiedFields": [
+        "Opening date"
+      ]
+    },
+    {
+      "id": "cafe-tirsos-coffee",
+      "name": "Tirso's Coffee",
+      "category": "cafe",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tirso%27s%20Coffee%20Roma%2C%20Sinaloa%20106%2C%20Roma%20Norte%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Sinaloa 106, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX",
+      "instagram": "tirsos.roma",
+      "vibe": "A croissant shop in Roma Norte that also serves coffee and fresh juice.",
+      "lat": 19.4203374,
+      "lng": -99.1684708,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "New cafés post (Ashley, 2026-12-09)",
+      "group": "coffee",
+      "image": "photos/cafe-tirsos-coffee.webp",
+      "imageCredit": "Photo: Tirso's Coffee",
+      "isNew": true,
+      "sources": [
+        {
+          "label": "The Happening, 23 Sep 2026",
+          "checkedOn": "2026-12-09",
+          "url": "https://thehappening.com/8-nuevos-lugares-para-ir-por-un-cafecito-en-cdmx/",
+          "note": "Lists Tirsos Coffee at Sinaloa 106, Roma Norte, as a new café."
+        },
+        {
+          "label": "Tirso's Coffee official site",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.tirsoscoffee.com/",
+          "note": "Describes itself as a croissant shop with coffee and juice, Sinaloa 106-802, Roma Norte. Its hours (Tue–Sun 10–6) differ from Google Maps (daily 7 am–8 pm), so no hours are shown."
+        },
+        {
+          "label": "Google Maps listing (Tirso's Coffee Roma)",
+          "checkedOn": "2026-12-09",
+          "note": "Pin from the Google Maps place listing; address matched."
+        },
+        {
+          "label": "Photo from Tirso's Coffee official site",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.tirsoscoffee.com/",
+          "note": "Product photo (croissant_fresa_capricho.jpg), resized only, not edited; reuse permission not confirmed."
+        }
+      ],
+      "unverifiedFields": [
+        "Opening date",
+        "Hours (sources conflict)"
       ]
     }
   ],
