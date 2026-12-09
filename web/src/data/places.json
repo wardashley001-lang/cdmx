@@ -9921,7 +9921,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
       "group": "eat",
-      "image": null,
+      "image": "photos/tacos-los-super-elegantes.webp",
       "isNew": true,
       "sources": [
         {
@@ -9941,12 +9941,19 @@
           "checkedOn": "2026-12-02",
           "url": "https://nominatim.openstreetmap.org/search?q=396%20Calle%20Campeche%2C%20Condesa",
           "note": "Address-number match; pin is address-level, not confirmed on the door."
+        },
+        {
+          "label": "Photo from Los Super Elegantes's Instagram post",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/lossuperelegantes___/p/De-QaZSIzEI/",
+          "note": "Venue's own Instagram post (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Los Super Elegantes"
     },
     {
       "id": "bakery-petite-folie-roma-norte",
@@ -9963,7 +9970,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
       "group": "coffee",
-      "image": null,
+      "image": "photos/bakery-petite-folie-roma-norte.webp",
       "isNew": true,
       "sources": [
         {
@@ -9977,12 +9984,19 @@
           "checkedOn": "2026-12-02",
           "url": "https://nominatim.openstreetmap.org/search?q=Colima%2029%2C%20Roma%20Norte%2C%20Ciudad%20de%20M%C3%A9xico",
           "note": "Address-number match; pin is address-level, not confirmed on the door."
+        },
+        {
+          "label": "Photo from Petite Folie's Instagram post",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/petitefoliemx/p/Dfr5l7EKzPO/",
+          "note": "Venue's own Instagram post (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Petite Folie"
     },
     {
       "id": "dessert-jocoque-house-polanco",
@@ -10042,7 +10056,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
       "group": "coffee",
-      "image": null,
+      "image": "photos/cafe-soul-matcha-roma-norte.webp",
       "isNew": true,
       "sources": [
         {
@@ -10056,12 +10070,19 @@
           "checkedOn": "2026-12-02",
           "url": "https://nominatim.openstreetmap.org/search?q=151%20Calle%20Tabasco%2C%20Roma%20Norte",
           "note": "Address-number match; pin is address-level, not confirmed on the door."
+        },
+        {
+          "label": "Photo from Soul Matcha's Instagram post",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/soulmatchamx/p/DgXq3CAxXE2/",
+          "note": "Venue's own Instagram post (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Soul Matcha"
     },
     {
       "id": "cafe-pileta",
@@ -10298,7 +10319,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
       "group": "eat",
-      "image": null,
+      "image": "photos/mexican-cibeles.webp",
       "isNew": true,
       "sources": [
         {
@@ -10324,12 +10345,19 @@
           "checkedOn": "2026-12-02",
           "url": "https://www.opentable.com.mx/r/cantina-cibeles-cdmx",
           "note": "Google Maps lists 'Cibeles Restaurante - Bar', Pl. Villa de Madrid 17b, operational; coordinates 19.42034, -99.16691. Instagram handle not found, not guessed."
+        },
+        {
+          "label": "Photo from Cibeles's Instagram post",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/cibeles.cdmx/p/DgbVLe5kWVO/",
+          "note": "Venue's own Instagram post (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Cibeles"
     },
     {
       "id": "mexican-bacanal",
@@ -10346,7 +10374,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
       "group": "eat",
-      "image": null,
+      "image": "photos/mexican-bacanal.webp",
       "isNew": true,
       "sources": [
         {
@@ -10359,11 +10387,18 @@
           "label": "Google Maps listing (via maps data)",
           "checkedOn": "2026-12-09",
           "note": "Bacanal, Sinaloa 170, Roma Nte., operational; coordinates 19.41969, -99.17133."
+        },
+        {
+          "label": "Photo from Bacanal's Instagram post",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/bacanalmex/p/Dgia2pyn7cO/",
+          "note": "Venue's own Instagram post (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Bacanal"
     },
     {
       "id": "bars-tacube",
@@ -10380,7 +10415,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
       "group": "drinks",
-      "image": null,
+      "image": "photos/bars-tacube.webp",
       "isNew": true,
       "sources": [
         {
@@ -10393,11 +10428,18 @@
           "label": "Google Maps listing (via maps data)",
           "checkedOn": "2026-12-09",
           "note": "Tacube, Av. Álvaro Obregón 228-Loc 1, Roma Nte., operational; coordinates 19.41698, -99.16537."
+        },
+        {
+          "label": "Photo from Tacube's Instagram post",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/tacube.mx/p/Dgfx5vHHL_T/",
+          "note": "Venue's own Instagram post (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Tacube"
     },
     {
       "id": "cafe-nico-pan-y-cafe",
@@ -10414,7 +10456,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
       "group": "coffee",
-      "image": null,
+      "image": "photos/cafe-nico-pan-y-cafe.webp",
       "isNew": true,
       "sources": [
         {
@@ -10427,11 +10469,18 @@
           "label": "Google Maps listing (via maps data)",
           "checkedOn": "2026-12-09",
           "note": "Nico Pan y Café, Calle Mexicali 32, Hipódromo, operational; coordinates 19.40800, -99.17350."
+        },
+        {
+          "label": "Photo from Nico Pan y Café's Instagram post",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/nicopanycafe/p/Dd5CIzrNj6e/",
+          "note": "Venue's own Instagram post (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Nico Pan y Café"
     },
     {
       "id": "wine-conchudo",
@@ -10489,7 +10538,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
       "group": "drinks",
-      "image": null,
+      "image": "photos/wine-el-98.webp",
       "isNew": true,
       "sources": [
         {
@@ -10502,11 +10551,18 @@
           "label": "Google Maps listing (via maps data)",
           "checkedOn": "2026-12-09",
           "note": "El 98, Av. Vicente Suárez 41, Condesa, operational; coordinates 19.41178, -99.17549."
+        },
+        {
+          "label": "Photo from EL 98's Instagram post",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/seleccionel98/p/Dgk5IQdlpb_/",
+          "note": "Venue's own Instagram post (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: EL 98"
     },
     {
       "id": "cafe-hart",
