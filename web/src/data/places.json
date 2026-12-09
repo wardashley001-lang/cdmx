@@ -10229,7 +10229,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
       "group": "eat",
-      "image": null,
+      "image": "photos/contemporary-garda.webp",
       "isNew": true,
       "sources": [
         {
@@ -10249,12 +10249,19 @@
           "checkedOn": "2026-12-02",
           "url": "https://www.opentable.com.mx/r/garda-reservations-ciudad-de-mexico",
           "note": "Google Maps lists Garda Gastrobar, Medellín 176, Roma Nte., operational; coordinates 19.41328, -99.16479. The listing links to Garda's OpenTable page."
+        },
+        {
+          "label": "Photo from Garda's official website",
+          "checkedOn": "2026-12-09",
+          "url": "https://gardagastrobar.mx/",
+          "note": "Venue's own photo (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Garda"
     },
     {
       "id": "mexican-cibeles",
@@ -10421,7 +10428,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
       "group": "drinks",
-      "image": null,
+      "image": "photos/wine-conchudo.webp",
       "isNew": true,
       "sources": [
         {
@@ -10434,11 +10441,18 @@
           "label": "Google Maps listing (via maps data)",
           "checkedOn": "2026-12-09",
           "note": "Conchudo, Praga 29, Juárez, operational; coordinates 19.42413, -99.16958."
+        },
+        {
+          "label": "Photo from Conchudo's official website",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.conchudo.com.mx/",
+          "note": "Venue's own photo (cropped, not edited). Permission to reuse not yet confirmed."
         }
       ],
       "unverifiedFields": [
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Conchudo"
     },
     {
       "id": "wine-el-98",
