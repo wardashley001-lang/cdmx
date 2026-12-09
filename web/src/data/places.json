@@ -196,7 +196,7 @@
       ],
       "sourceFile": "CDMX_v2.csv",
       "group": "eat",
-      "image": null,
+      "image": "photos/seafood-contramar.webp",
       "michelin": {
         "year": 2026,
         "level": "bib"
@@ -213,8 +213,15 @@
           "checkedOn": "2026-11-02",
           "url": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/mexico-s-most-affordable-restaurants-in-2026",
           "note": "Name confirmed on Michelin's own list."
+        },
+        {
+          "label": "Photo from Contramar's official website",
+          "checkedOn": "2026-12-09",
+          "url": "https://contramar.com.mx",
+          "note": "Venue's own photo (cropped, not edited). Permission to reuse not yet confirmed."
         }
-      ]
+      ],
+      "imageCredit": "Photo: Contramar"
     },
     {
       "id": "seafood-mi-compa-chava-marisquer-a",
@@ -3915,7 +3922,7 @@
       ],
       "sourceFile": "CDMX.csv",
       "group": "eat",
-      "image": null,
+      "image": "photos/mexican-quintonil.webp",
       "michelin": {
         "year": 2026,
         "level": "two-star"
@@ -3932,8 +3939,15 @@
           "checkedOn": "2026-11-02",
           "url": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-mexico-for-2026-and-the-year-s-key-trends",
           "note": "Name and star level confirmed on Michelin's own list."
+        },
+        {
+          "label": "Photo from Quintonil's official website",
+          "checkedOn": "2026-12-09",
+          "url": "https://quintonil.com",
+          "note": "Venue's own photo (cropped, not edited). Permission to reuse not yet confirmed."
         }
-      ]
+      ],
+      "imageCredit": "Photo: Quintonil"
     },
     {
       "id": "mexican-balc-n-del-z-calo",
@@ -5893,7 +5907,7 @@
       ],
       "sourceFile": "CDMX.csv",
       "group": "eat",
-      "image": null,
+      "image": "photos/contemporary-gaba-restaurante.webp",
       "michelin": {
         "year": 2026,
         "level": "one-star",
@@ -5911,8 +5925,15 @@
           "checkedOn": "2026-11-02",
           "url": "https://guide.michelin.com/us/en/article/michelin-guide-ceremony/every-michelin-starred-restaurant-in-mexico-for-2026-and-the-year-s-key-trends",
           "note": "Name and star level confirmed on Michelin's own list."
+        },
+        {
+          "label": "Photo from Gabá's official website",
+          "checkedOn": "2026-12-09",
+          "url": "https://gabarestaurante.com",
+          "note": "Venue's own photo (cropped, not edited). Permission to reuse not yet confirmed."
         }
-      ]
+      ],
+      "imageCredit": "Photo: Gabá"
     },
     {
       "id": "contemporary-arda",
