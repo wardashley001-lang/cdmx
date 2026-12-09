@@ -11,7 +11,7 @@ This is the public repo for laguerasguide.com (the app is in `web/`). Claude Cod
 
 ## Rules
 - Ashley approves everything public. Do not publish, deploy new features, spend money, create accounts, send email or messages, or contact venues without her go-ahead for that exact action.
-- Workflow: branch, push, open a draft PR, show Ashley screenshots, merge (squash) only after she says yes. Deploys run on pushes to `main` that touch `web/**`.
+- Workflow: branch, push, open a draft PR, run the checks below, show Ashley screenshots, then merge (squash) your own PR once the checks pass (standing rule from Ashley: merge even if she has not approved yet; only she publishes to Instagram). Deploys run on pushes to `main` that touch `web/**`, so keep new features hidden behind the gates below until she approves them.
 - Never invent facts about places or write personal experiences as if Ashley said them. Sources go in `sources[]`; the first-person voice only on text Ashley approved.
 - Photos: only ones Ashley supplies, with a credit line.
 - No mailing address anywhere (files, pages, emails).
