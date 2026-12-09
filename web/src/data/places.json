@@ -10077,7 +10077,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
       "group": "coffee",
-      "image": null,
+      "image": "photos/cafe-pileta.webp",
       "isNew": true,
       "sources": [
         {
@@ -10085,13 +10085,20 @@
           "checkedOn": "2026-12-02",
           "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/pileta",
           "note": "Features it as new; no opening date is given. The page lists Aguascalientes 112 and the map coordinates used for the pin."
+        },
+        {
+          "label": "Photo from Time Out México article",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/pileta",
+          "note": "Press photo (cropped, not edited); venue has no website of its own. Credited to Time Out México; reuse permission not confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
       ],
-      "instagram": null
+      "instagram": null,
+      "imageCredit": "Photo: Time Out México"
     },
     {
       "id": "bars-bar-oliva",
@@ -10108,7 +10115,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
       "group": "drinks",
-      "image": null,
+      "image": "photos/bars-bar-oliva.webp",
       "isNew": true,
       "sources": [
         {
@@ -10128,12 +10135,19 @@
           "checkedOn": "2026-12-02",
           "url": "https://nominatim.openstreetmap.org/search?q=92%20Calle%20Jalapa%2C%20Roma%20Norte",
           "note": "Address-number match; pin is address-level, not confirmed on the door."
+        },
+        {
+          "label": "Photo from Time Out México article",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/bares-y-cantinas/bar-oliva",
+          "note": "Press photo (cropped, not edited); venue has no website of its own. Credited to Time Out México; reuse permission not confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Time Out México"
     },
     {
       "id": "american-boa-steakhouse",
