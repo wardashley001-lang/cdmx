@@ -10303,6 +10303,176 @@
         "Exact map pin",
         "Opening date"
       ]
+    },
+    {
+      "id": "mexican-bacanal",
+      "name": "Bacanal",
+      "category": "mexican",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bacanal%2C%20Sinaloa%20170%2C%20Roma%20Norte%2C%20Cuauht%C3%A9moc%2C%2006700%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Sinaloa 170, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, CDMX",
+      "instagram": "bacanalmex",
+      "vibe": "A Mexican asador in Roma Norte from chefs Atzin Santos and Juan Pablo Ballesteros: grill, sharing plates, taco de trompita at the bar, and a wine cellar it wants to be Mexico's most important.",
+      "lat": 19.4196865,
+      "lng": -99.1713255,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
+      "group": "eat",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "Food & Wine en Español, 23 Nov 2026",
+          "checkedOn": "2026-12-09",
+          "url": "https://foodandwineespanol.com/gastronomia/restaurantes/bacanal-roma-del-taco-en-la-barra-al-arroz-para-compartir/",
+          "note": "Opened Nov 2026; exact day not published."
+        },
+        {
+          "label": "Google Maps listing (via maps data)",
+          "checkedOn": "2026-12-09",
+          "note": "Bacanal, Sinaloa 170, Roma Nte., operational; coordinates 19.41969, -99.17133."
+        }
+      ],
+      "unverifiedFields": [
+        "Opening date"
+      ]
+    },
+    {
+      "id": "bars-tacube",
+      "name": "Tacube",
+      "category": "bars",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tacube%2C%20Av.%20%C3%81lvaro%20Obreg%C3%B3n%20228%2C%20Roma%20Norte%2C%20Cuauht%C3%A9moc%2C%2006700%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX",
+      "neighborhood": "Roma Norte",
+      "address": "Av. Álvaro Obregón 228, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, CDMX",
+      "instagram": "tacube.mx",
+      "vibe": "A cocktail and wine bar from bartender Eli Martínez Bello with chef Daniela Soto-Innes: classic drinks, a wine list, and Mexican ferments like tepache in the cocktails.",
+      "lat": 19.4169791,
+      "lng": -99.1653676,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
+      "group": "drinks",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "The Happening, 28 Nov 2026",
+          "checkedOn": "2026-12-09",
+          "url": "https://thehappening.com/nuevos-hotspots-para-conocer-en-diciembre-2026/",
+          "note": "Lists Tacube among new December hotspots; opened Oct 2026 per Latinas.media."
+        },
+        {
+          "label": "Google Maps listing (via maps data)",
+          "checkedOn": "2026-12-09",
+          "note": "Tacube, Av. Álvaro Obregón 228-Loc 1, Roma Nte., operational; coordinates 19.41698, -99.16537."
+        }
+      ],
+      "unverifiedFields": [
+        "Opening date"
+      ]
+    },
+    {
+      "id": "cafe-nico-pan-y-cafe",
+      "name": "Nico Pan y Café",
+      "category": "cafe",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nico%20Pan%20y%20Caf%C3%A9%2C%20Calle%20Mexicali%2032%2C%20Hip%C3%B3dromo%2C%20Cuauht%C3%A9moc%2C%2006100%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX",
+      "neighborhood": "Hipódromo Condesa",
+      "address": "Calle Mexicali 32, Hipódromo, Cuauhtémoc, 06100 Ciudad de México, CDMX",
+      "instagram": "nicopanycafe",
+      "vibe": "A coffee and pan dulce café with conchas, croissants, cinnamon rolls, iced coffee and outdoor tables.",
+      "lat": 19.4079983,
+      "lng": -99.1735034,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
+      "group": "coffee",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "Instagram profile @nicopanycafe",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/nicopanycafe",
+          "note": "Opened Dec 2026; exact day not published."
+        },
+        {
+          "label": "Google Maps listing (via maps data)",
+          "checkedOn": "2026-12-09",
+          "note": "Nico Pan y Café, Calle Mexicali 32, Hipódromo, operational; coordinates 19.40800, -99.17350."
+        }
+      ],
+      "unverifiedFields": [
+        "Opening date"
+      ]
+    },
+    {
+      "id": "wine-conchudo",
+      "name": "Conchudo",
+      "category": "wine",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Conchudo%2C%20Praga%2029%2C%20Ju%C3%A1rez%2C%20Cuauht%C3%A9moc%2C%2006600%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX",
+      "neighborhood": "Juárez",
+      "address": "Praga 29, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX",
+      "instagram": "conchudo_oysterbar",
+      "vibe": "An oyster bar and wine bar with natural wine by the glass, cocktails and oysters on ice.",
+      "lat": 19.4241289,
+      "lng": -99.1695837,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
+      "group": "drinks",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "Conchudo website",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.conchudo.com.mx/",
+          "note": "Opened Dec 2026; exact day not published."
+        },
+        {
+          "label": "Google Maps listing (via maps data)",
+          "checkedOn": "2026-12-09",
+          "note": "Conchudo, Praga 29, Juárez, operational; coordinates 19.42413, -99.16958."
+        }
+      ],
+      "unverifiedFields": [
+        "Opening date"
+      ]
+    },
+    {
+      "id": "wine-el-98",
+      "name": "EL 98",
+      "category": "wine",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=EL%2098%2C%20Av.%20Vicente%20Su%C3%A1rez%2041%2C%20Condesa%2C%20Cuauht%C3%A9moc%2C%2006140%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX",
+      "neighborhood": "Hipódromo Condesa",
+      "address": "Av. Vicente Suárez 41, Condesa, Cuauhtémoc, 06140 Ciudad de México, CDMX",
+      "instagram": "seleccionel98",
+      "vibe": "A café by day and wine bar with sports (Club Deportivo El 98), with breakfast and dinner menus.",
+      "lat": 19.4117759,
+      "lng": -99.1754908,
+      "priceTier": null,
+      "occasionTags": [],
+      "sourceFile": "PICKS_LIST.md (Muse picks) 2026-12-09",
+      "group": "drinks",
+      "image": null,
+      "isNew": true,
+      "sources": [
+        {
+          "label": "Instagram profile @seleccionel98",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.instagram.com/seleccionel98",
+          "note": "Opened Nov 2026; exact day not published."
+        },
+        {
+          "label": "Google Maps listing (via maps data)",
+          "checkedOn": "2026-12-09",
+          "note": "El 98, Av. Vicente Suárez 41, Condesa, operational; coordinates 19.41178, -99.17549."
+        }
+      ],
+      "unverifiedFields": [
+        "Opening date"
+      ]
     }
   ],
   "meta": {
