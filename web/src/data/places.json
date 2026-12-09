@@ -9978,7 +9978,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
       "group": "coffee",
-      "image": null,
+      "image": "photos/dessert-jocoque-house-polanco.webp",
       "isNew": true,
       "sources": [
         {
@@ -9992,12 +9992,19 @@
           "checkedOn": "2026-12-02",
           "url": "https://nominatim.openstreetmap.org/search?q=249%20Calle%20Laguna%20de%20T%C3%A9rminos%2C%20Polanco",
           "note": "Address-number match; pin is address-level, not confirmed on the door."
+        },
+        {
+          "label": "Photo from the venue's own website",
+          "checkedOn": "2026-12-09",
+          "url": "https://jocoquehouse.mx/",
+          "note": "Baklava photo from Jocoque House's own website (brand photography); cropped and resized only, not edited. Venue permission to reuse not confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
-      ]
+      ],
+      "imageCredit": "Photo: Jocoque House"
     },
     {
       "id": "cafe-soul-matcha-roma-norte",
@@ -10121,7 +10128,7 @@
       "occasionTags": [],
       "sourceFile": "PICKS_LIST.md (Ashley's Picks board) 2026-12-02",
       "group": "eat",
-      "image": null,
+      "image": "photos/american-boa-steakhouse.webp",
       "isNew": true,
       "sources": [
         {
@@ -10135,13 +10142,20 @@
           "checkedOn": "2026-12-02",
           "url": "https://foodandpleasure.com/restaurantes-nuevos-cdmx-noviembre-2026/",
           "note": "Listed among Nov 2026 openings."
+        },
+        {
+          "label": "Photo from the venue's own website",
+          "checkedOn": "2026-12-09",
+          "url": "https://www.boasteak.com/location/mexico-city/",
+          "note": "Bar photo used as the image on BOA's own Mexico City page; cropped and resized only, not edited. Venue permission to reuse not confirmed."
         }
       ],
       "unverifiedFields": [
         "Exact map pin",
         "Opening date"
       ],
-      "instagram": null
+      "instagram": null,
+      "imageCredit": "Photo: BOA Steakhouse"
     },
     {
       "id": "japanese-ramen-oscuro",
